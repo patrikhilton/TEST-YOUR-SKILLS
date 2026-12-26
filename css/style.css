@@ -24,6 +24,22 @@ img {
   white-space: nowrap;
 }
 
+.button {
+  display: inline-block;
+  padding: 17px 37px;
+  background-color: #5474fd;
+  color: #fff;
+  font-family: "Aleo", serif;
+  font-size: 16px;
+  letter-spacing: 1.2px;
+  line-height: 26px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.button:hover, .button:focus-visible {
+  background-color: #3a5ae0;
+}
+
 .hero {
   display: flex;
   flex-direction: column;
@@ -152,4 +168,55 @@ button:focus-visible,
 input:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 3px;
+}
+
+.why {
+  display: flex;
+  align-items: center;
+  min-height: 685px;
+  padding: 48px 24px;
+  background: #2b2b2b url("../images/why-bg.jpg") center/cover no-repeat;
+}
+.why__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  width: 100%;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+.why__text {
+  flex: 1 1 320px;
+  max-width: 560px;
+}
+.why__text p {
+  margin: 0 0 26px;
+  color: #e8e8e8;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  line-height: 26px;
+}
+.why__text p:last-of-type {
+  margin-bottom: 47px;
+}
+.why__title {
+  margin: 0 0 42px;
+  font-family: "Aleo", serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.why__images {
+  display: flex;
+  flex: 0 1 440px;
+  flex-direction: column;
+  gap: 10px;
+}
+.why__images img {
+  width: 80%;
+}
+.why__images img:last-child {
+  align-self: flex-end;
 }/*# sourceMappingURL=style.css.map */

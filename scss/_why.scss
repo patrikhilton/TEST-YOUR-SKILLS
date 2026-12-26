@@ -1,0 +1,60 @@
+@use 'variables' as *;
+
+.why {
+  display: flex;
+  align-items: center;
+  min-height: 685px;
+  padding: 48px 24px;
+  background: $dark url('../images/why-bg.jpg') center / cover no-repeat;
+
+  &__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    width: 100%;
+    max-width: $content-width;
+    margin: 0 auto;
+  }
+
+  &__text {
+    flex: 1 1 320px;
+    max-width: 560px;
+
+    p {
+      margin: 0 0 26px;
+      color: $text;
+      font-size: 16px;
+      letter-spacing: 1.6px;
+      line-height: 26px;
+    }
+
+    p:last-of-type {
+      margin-bottom: 47px;
+    }
+  }
+
+  &__title {
+    margin: 0 0 42px;
+    font-family: $font-heading;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  &__images {
+    display: flex;
+    flex: 0 1 440px;
+    flex-direction: column;
+    gap: 10px;
+
+    img {
+      width: 80%;
+    }
+
+    img:last-child {
+      align-self: flex-end;
+    }
+  }
+}
