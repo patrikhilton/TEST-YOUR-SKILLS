@@ -144,3 +144,7 @@ input:focus-visible {
   outline: 3px solid $white;
   outline-offset: 3px;
 }
+
+.search__input:not(:placeholder-shown):invalid {
+  box-shadow: inset 0 0 0 3px $red;
+}

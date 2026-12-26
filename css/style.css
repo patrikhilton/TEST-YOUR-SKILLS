@@ -172,6 +172,14 @@ input:focus-visible {
   outline-offset: 3px;
 }
 
+.search__input:not(:-moz-placeholder):invalid {
+  box-shadow: inset 0 0 0 3px #ff6363;
+}
+
+.search__input:not(:placeholder-shown):invalid {
+  box-shadow: inset 0 0 0 3px #ff6363;
+}
+
 .why {
   display: flex;
   align-items: center;
@@ -435,4 +443,52 @@ input:focus-visible {
 }
 .footer__link--blue:hover, .footer__link--blue:focus-visible {
   color: #fff;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 560px;
+  }
+  .nav__inner {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .nav__list {
+    justify-content: center;
+    gap: 8px 24px;
+  }
+  .destination {
+    min-height: 560px;
+  }
+  .testimonial {
+    min-height: 0;
+  }
+}
+@media (max-width: 575px) {
+  .hero__title {
+    font-size: 34px;
+    letter-spacing: 3px;
+  }
+  .hero__tagline {
+    font-size: 16px;
+    letter-spacing: 3px;
+  }
+  .search {
+    flex-direction: column;
+  }
+  .search__input {
+    flex: none;
+    height: 52px;
+    letter-spacing: 1px;
+  }
+  .search__button {
+    height: 52px;
+  }
+  .why__title,
+  .testimonial__title {
+    font-size: 30px;
+  }
+  .destination__card {
+    padding: 32px 20px;
+  }
 }/*# sourceMappingURL=style.css.map */

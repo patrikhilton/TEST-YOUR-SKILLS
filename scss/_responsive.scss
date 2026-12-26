@@ -1,0 +1,58 @@
+@media (max-width: 767px) {
+  .hero {
+    min-height: 560px;
+  }
+
+  .nav__inner {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .nav__list {
+    justify-content: center;
+    gap: 8px 24px;
+  }
+
+  .destination {
+    min-height: 560px;
+  }
+
+  .testimonial {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .hero__title {
+    font-size: 34px;
+    letter-spacing: 3px;
+  }
+
+  .hero__tagline {
+    font-size: 16px;
+    letter-spacing: 3px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+
+  .search__input {
+    flex: none;
+    height: 52px;
+    letter-spacing: 1px;
+  }
+
+  .search__button {
+    height: 52px;
+  }
+
+  .why__title,
+  .testimonial__title {
+    font-size: 30px;
+  }
+
+  .destination__card {
+    padding: 32px 20px;
+  }
+}
