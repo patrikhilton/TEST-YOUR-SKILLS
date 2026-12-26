@@ -99,10 +99,6 @@ img {
   letter-spacing: 2px;
   text-align: center;
 }
-.search__input::-moz-placeholder {
-  color: #999;
-  opacity: 1;
-}
 .search__input::placeholder {
   color: #999;
   opacity: 1;
@@ -172,12 +168,12 @@ input:focus-visible {
   outline-offset: 3px;
 }
 
-.search__input:not(:-moz-placeholder):invalid {
+.search__input:not(:placeholder-shown):invalid {
   box-shadow: inset 0 0 0 3px #ff6363;
 }
 
-.search__input:not(:placeholder-shown):invalid {
-  box-shadow: inset 0 0 0 3px #ff6363;
+.search__input:hover {
+  box-shadow: inset 0 0 0 2px #5474fd;
 }
 
 .why {
@@ -358,8 +354,7 @@ input:focus-visible {
 .testimonial__photo {
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .testimonial__body {
   padding: 46px 24px 32px 60px;

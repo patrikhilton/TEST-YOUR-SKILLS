@@ -148,3 +148,7 @@ input:focus-visible {
 .search__input:not(:placeholder-shown):invalid {
   box-shadow: inset 0 0 0 3px $red;
 }
+
+.search__input:hover {
+  box-shadow: inset 0 0 0 2px $blue;
+}
