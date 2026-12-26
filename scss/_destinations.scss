@@ -1,0 +1,62 @@
+@use 'variables' as *;
+
+.destination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 3fr auto 1fr;
+  min-height: 700px;
+  padding: 24px;
+  background-color: $dark;
+  background-position: center;
+  background-size: cover;
+
+  &--house {
+    background-image: url('../images/destination-1.jpg');
+  }
+
+  &--coast {
+    background-image: url('../images/destination-2.jpg');
+  }
+
+  &__inner {
+    display: flex;
+    grid-row: 2;
+    width: 100%;
+    max-width: $content-width;
+    margin: 0 auto;
+  }
+
+  &--coast &__inner {
+    justify-content: flex-end;
+  }
+
+  &__card {
+    width: 100%;
+    max-width: 543px;
+    padding: 47px 24px 53px 30px;
+    background-color: rgba(35, 35, 35, 0.9);
+  }
+
+  &__country {
+    margin: 0 0 22px;
+    color: $text;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    line-height: 26px;
+  }
+
+  &__title {
+    margin: 0 0 14px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    text-transform: uppercase;
+  }
+
+  &__text {
+    margin: 0 0 48px;
+    color: $text;
+    font-size: 16px;
+    line-height: 26px;
+  }
+}
