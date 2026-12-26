@@ -384,4 +384,55 @@ input:focus-visible {
   .testimonial__body {
     padding: 32px 24px;
   }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 271px;
+  padding: 24px 24px 48px;
+  background-color: #232323;
+  text-align: center;
+}
+.footer__logo {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 3.36px;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+.footer__tagline {
+  margin: 0 0 19px;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  line-height: 26px;
+}
+.footer__social {
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.footer__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: #e8e8e8;
+  font-size: 16px;
+  text-decoration: none;
+}
+.footer__link:hover, .footer__link:focus-visible {
+  color: #5474fd;
+}
+.footer__link--blue {
+  color: #5474fd;
+}
+.footer__link--blue:hover, .footer__link--blue:focus-visible {
+  color: #fff;
 }/*# sourceMappingURL=style.css.map */
