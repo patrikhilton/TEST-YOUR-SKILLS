@@ -5,7 +5,7 @@
 }
 
 body {
-  background-color: #2b2b2b;
+  background-color: #333;
   color: #fff;
   font-family: "Josefin Sans", sans-serif;
 }
@@ -47,7 +47,7 @@ img {
   justify-content: center;
   min-height: 739px;
   padding: 24px;
-  background: #2b2b2b url("../images/hero.jpg") center/cover no-repeat;
+  background: #333 url("../images/hero.jpg") center/cover no-repeat;
   text-align: center;
 }
 .hero__title {
@@ -92,7 +92,7 @@ img {
   padding: 0 16px;
   border: 0;
   background-color: #fff;
-  color: #2b2b2b;
+  color: #333;
   font-size: 14px;
   letter-spacing: 2px;
   text-align: center;
@@ -175,7 +175,7 @@ input:focus-visible {
   align-items: center;
   min-height: 685px;
   padding: 48px 24px;
-  background: #2b2b2b url("../images/why-bg.jpg") center/cover no-repeat;
+  background: #333 url("../images/why-bg.jpg") center/cover no-repeat;
 }
 .why__inner {
   display: flex;
@@ -219,4 +219,49 @@ input:focus-visible {
 }
 .why__images img:last-child {
   align-self: flex-end;
+}
+
+.steps {
+  min-height: 336px;
+  padding: 46px 24px;
+}
+.steps__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 52px 0 0;
+  background: url("../images/curves.png") top center/68% auto no-repeat;
+  list-style: none;
+  text-align: center;
+}
+.steps__icon {
+  padding: 0 14px;
+  background-color: #333;
+  font-size: 58px;
+}
+.steps__icon--blue {
+  color: #5474fd;
+}
+.steps__icon--red {
+  color: #ff6363;
+}
+.steps__icon--cyan {
+  color: #00a2ff;
+}
+.steps__title {
+  margin: 30px 0 0;
+  color: #e8e8e8;
+  font-family: "Aleo", serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+@media (max-width: 767px) {
+  .steps__list {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 0;
+    background: none;
+  }
 }/*# sourceMappingURL=style.css.map */

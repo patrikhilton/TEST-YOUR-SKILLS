@@ -1,0 +1,53 @@
+@use 'variables' as *;
+
+.steps {
+  min-height: 336px;
+  padding: 46px 24px;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 52px 0 0;
+    background: url('../images/curves.png') top center / 68% auto no-repeat; // png, 68% wide
+    list-style: none;
+    text-align: center;
+  }
+
+  &__icon {
+    padding: 0 14px; // hides the line behind the icon
+    background-color: $dark; // hides the line behind the icon
+    font-size: 58px;
+
+    &--blue {
+      color: $blue;
+    }
+
+    &--red {
+      color: $red;
+    }
+
+    &--cyan {
+      color: $cyan;
+    }
+  }
+
+  &__title {
+    margin: 30px 0 0;
+    color: $text;
+    font-family: $font-heading;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  @media (max-width: 767px) {
+    &__list {
+      grid-template-columns: 1fr;
+      gap: 48px;
+      padding: 0;
+      background: none;
+    }
+  }
+}
